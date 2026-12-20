@@ -1,6 +1,6 @@
 # دليل الهاكنتوش — Lenovo IdeaPad Flex 5 14ITL05 / 15ITL05
 
-[English](HACKINTOSH-GUIDE.md) | **العربية**
+[English](HACKINTOSH-GUIDE.md) | **العربية** · شاشة اللمس/القلم/التاتش باد: [EN](TOUCH-PEN-TRACKPAD-GUIDE.md) · [AR](TOUCH-PEN-TRACKPAD-GUIDE.ar.md)
 
 **المنصة:** Intel Tiger Lake، معالج Core i5-1135G7 (4 أنوية / 8 خيوط)، كرت شاشة Intel Xe المدمج، ذاكرة 8 GB
 **البوت لودر:** OpenCore (هذا الـ EFI)

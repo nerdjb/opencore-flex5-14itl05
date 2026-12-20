@@ -14,6 +14,8 @@ See `SANITIZATION-REPORT.md` for exactly what was removed.
 | `EFI/` | the bootloader folder — copy this to the EFI partition |
 | `HACKINTOSH-GUIDE.md` | full install guide, English (BIOS → USB → install → post-install → troubleshooting) |
 | `HACKINTOSH-GUIDE.ar.md` | دليل التثبيت الكامل بالعربية |
+| `TOUCH-PEN-TRACKPAD-GUIDE.md` | touchscreen, pen & trackpad guide (EN) |
+| `TOUCH-PEN-TRACKPAD-GUIDE.ar.md` | دليل شاشة اللمس والقلم والتاتش باد |
 | `SANITIZATION-REPORT.md` | list of removed identifiers + commands to re-verify |
 | `SHA256SUMS.txt` | checksums of the archive |
 
