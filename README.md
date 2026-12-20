@@ -12,7 +12,8 @@ See `SANITIZATION-REPORT.md` for exactly what was removed.
 | File | What it is |
 |---|---|
 | `EFI/` | the bootloader folder — copy this to the EFI partition |
-| `HACKINTOSH-GUIDE.md` | full install guide (BIOS → USB → install → post-install → troubleshooting) |
+| `HACKINTOSH-GUIDE.md` | full install guide, English (BIOS → USB → install → post-install → troubleshooting) |
+| `HACKINTOSH-GUIDE.ar.md` | دليل التثبيت الكامل بالعربية |
 | `SANITIZATION-REPORT.md` | list of removed identifiers + commands to re-verify |
 | `SHA256SUMS.txt` | checksums of the archive |
 

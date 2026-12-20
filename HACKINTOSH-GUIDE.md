@@ -1,5 +1,7 @@
 # Hackintosh Guide — Lenovo IdeaPad Flex 5 14ITL05 / 15ITL05
 
+**English** | [العربية](HACKINTOSH-GUIDE.ar.md)
+
 **Platform:** Intel Tiger Lake, Core i5-1135G7 (4C/8T), Intel Xe iGPU, 8 GB RAM
 **Bootloader:** OpenCore (this EFI)
 **macOS:** 26.x (Tahoe family) — tested build 26.7.4 (25G429)
